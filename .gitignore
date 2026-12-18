@@ -1,0 +1,11 @@
+/agent/temp/
+/AGENTS.local.md
+__pycache__/
+*.py[cod]
+
+/tutorial/*
+!/tutorial/proj/
+/tutorial/proj/*
+!/tutorial/proj/blender/
+
+*.blend[0-9]*
